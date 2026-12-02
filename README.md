@@ -128,7 +128,7 @@ Developed an interactive Power BI dashboard consisting of a landing page and fiv
 
 ### 3. Vehicle Type Analysis
 
-![Vehicle Type Analysis](./Dashboards/Screenshot%202026-11-27%20123115.png)
+![Vehicle Type Analysis](./Dashboards/Screenshot%202026-11-27%20123155.png)
 
 ### 4. Customer and Ride Analysis
 
