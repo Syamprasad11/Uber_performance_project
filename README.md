@@ -124,15 +124,15 @@ Developed an interactive Power BI dashboard consisting of a landing page and fiv
 
 ### 2. Overview Analysis
 
-![Overview Analysis](./Dashboards/Your_Overview.png)
+![Overview Analysis](./Dashboards/Screenshot%202026-11-27%20123135.png)
 
 ### 3. Vehicle Type Analysis
 
-![Vehicle Type Analysis](./Dashboards/Your_Vehicle_Type.png)
+![Vehicle Type Analysis](./Dashboards/Screenshot%202026-11-27%20123115.png)
 
 ### 4. Customer and Ride Analysis
 
-![Customer and Ride Analysis](./Dashboards/Your_Customer_Ride.png)
+![Customer and Ride Analysis](./Dashboards/Screenshot%202026-11-27%20123211.png)
 
 ### 5. Booking and Cancellation Analysis
 
@@ -140,15 +140,15 @@ This page contains two interactive analytical views using Power BI Bookmarks and
 
 **Booking Analysis**
 
-![Booking Analysis](./Dashboards/Your_Booking_Analysis.png)
+![Booking Analysis](./Dashboards/Screenshot%202026-11-27%20123253.png)
 
 **Cancellation Analysis**
 
-![Cancellation Analysis](./Dashboards/Your_Cancellation_Analysis.png)
+![Cancellation Analysis](./Dashboards/Screenshot%202026-11-27%20123226.png)
 
 ### 6. Revenue Analysis
 
-![Revenue Analysis](./Dashboards/Your_Revenue_Analysis.png)
+![Revenue Analysis](./Dashboards/Screenshot%202026-11-27%20123308.png)
 
 ## Key Findings
 
