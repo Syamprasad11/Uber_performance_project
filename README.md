@@ -150,7 +150,7 @@ This page contains two interactive analytical views using Power BI Bookmarks and
 
 ![Revenue Analysis](./Dashboards/Screenshot%202026-11-27%20123308.png)
 
-## Key Findings
+## Key Business Findings
 
 - Analyzed approximately **150,000 ride booking records**.
 - Approximately **62% of bookings were successfully completed**.
@@ -159,6 +159,26 @@ This page contains two interactive analytical views using Power BI Bookmarks and
 - Evaluated cancellation patterns across different vehicle types.
 - Analyzed ride completion and cancellation trends to understand operational performance.
 - Investigated customer and driver ratings to understand service quality.
+
+## Business Recommendations
+
+Based on the ride booking and performance analysis, the following recommendations can help improve operational efficiency, customer satisfaction, and revenue performance.
+
+- **Reduce Driver Cancellations:** Identify common patterns behind driver cancellations and improve driver availability and ride allocation strategies to minimize cancelled bookings.
+
+- **Improve Customer Experience:** Analyze customer cancellation behavior and address potential issues related to waiting time, driver availability, and booking experience.
+
+- **Optimize Vehicle Allocation:** Monitor booking demand and cancellation rates across different vehicle types to ensure better vehicle availability and resource utilization.
+
+- **Improve Driver Performance:** Regularly monitor driver ratings, ride completion rates, and cancellation patterns to identify areas where driver performance can be improved.
+
+- **Enhance Operational Efficiency:** Analyze average Vehicle Time of Arrival (VTAT) and Customer Time of Arrival (CTAT) to identify delays and improve pickup efficiency.
+
+- **Optimize Revenue Performance:** Monitor booking value, ride distance, and revenue patterns to identify opportunities for improving financial performance.
+
+- **Strengthen Booking Management:** Use booking trends and historical data to understand customer demand, improve ride allocation, and reduce incomplete bookings.
+
+These recommendations can help ride-hailing platforms reduce cancellations, improve service quality, optimize resource utilization, and achieve better overall business performance.  
 
 ## Key Skills Demonstrated
 
